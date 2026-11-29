@@ -221,12 +221,15 @@ p {
 
 .multi-video-box {
     background-color: white;
-    padding-top: 20px;
+    padding-top: 10px;
     padding-bottom: 0px;
+    padding-left: 5px;
+    padding-right: 5px;
 
-    @media (min-width: 648px) {
-        padding: 0 40px;
-    }
+        @media (min-width: 648px) {
+            margin: 0 20px;
+            padding: 0 40px;
+        }
 }
 
 .thumbnail-wrapper {
