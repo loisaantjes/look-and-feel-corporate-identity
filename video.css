@@ -3,7 +3,6 @@ body {
     height: 100%;
     display: flex;
     flex-direction: column;
-    align-items: center;
     margin: 0%;
     overflow-x: hidden;
     background-color: var(--primary-color)
@@ -217,7 +216,6 @@ p {
             padding-top: 20px;
         }
     } 
-}
 
 
 .multi-video-box {
@@ -238,6 +236,7 @@ p {
     line-height: 0;
     border: 5px solid transparent; 
     transition: border-color 0.2s ease;
+    margin-top: 0px;
 
     &:hover {
         border-color: var(--primary-color);
@@ -260,6 +259,7 @@ p {
             &:hover {
                 text-decoration: underline; color: var(--primary-color);
             }
+}
 }
 
 /* BETWEEN-STYLING
@@ -303,10 +303,13 @@ Classes: .logo-balk*/
             display: block;
             height: 20px;
             width: auto;
+        }
+        }
 }
 
 .niks-missen {  
     text-align: center;
+    margin: 0;
 
         h2, p {
             color: white;
@@ -343,7 +346,6 @@ form {
 .send-form {
     margin-top: 20px;
     max-width: 80%;
-    display: flex;
     align-items: center;
     justify-content: center;
     
@@ -362,7 +364,7 @@ form {
     padding: 0.9375rem 1.5625rem;
     font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition:  0.3s ease;
 
         &:hover {
             background-color: var(--button-hover-color);
@@ -401,15 +403,13 @@ footer {
             width: 180px;
             height: auto;
             flex-shrink: 0;
-        }
-}
-
 
                 img {
                     width: 100%;
                     margin-top: 25px;
                     margin-bottom: 25px;
                 }
+        }
 
         h3 {
             color: white;
@@ -420,11 +420,16 @@ footer {
 h4 a {
     color: white;
     text-decoration: none;
-    font-size: 32px;
+    font-size: 20px;
+    margin-top: 15px;
 
         &:hover {
             color: white;
             text-decoration: underline;
+            text-decoration-color: var(--primary-color);
+        }
+}
+
 .footer-links {
     display: flex;
     flex-direction: row; 
@@ -449,6 +454,8 @@ h4 a {
         width: 50px;
         height: 50px;
     }
+}
+
 .info-onder {
     display: flex;
     flex-direction: column;
