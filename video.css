@@ -374,6 +374,7 @@ Classes: .aanmelden-nieuwsbrief, #Voornaam, #Achternaam, #Email-adres, .send-for
 footer {
     background-color: black;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     width: 100%;
@@ -385,8 +386,9 @@ footer {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: 100%;
-    margin: 0 20px;
+    color: white;
+    cursor: pointer;
+    margin: 0 15px;
 
         .logo-footer {
             display: flex;
