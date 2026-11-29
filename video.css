@@ -23,6 +23,15 @@ header {
     height: auto;
     top: 0%;
     box-sizing: border-box;
+
+        img {
+            display: flex;
+            max-height: 35px;
+            width: auto;
+            margin: 10px;
+            margin-left: 15px;
+            flex-shrink: 0;
+        }
 }
 
 .header-top {
@@ -30,15 +39,6 @@ header {
     justify-content: space-between;
     align-items: center;
     width: 100%;
-}
-
-img {
-    display: flex;
-    max-height: 35px;
-    width: auto;
-    margin: 10px;
-    margin-left: 15px;
-    flex-shrink: 0;
 }
 
 .search {
@@ -394,13 +394,21 @@ footer {
 
         .logo-footer {
             display: flex;
+            flex-direction: column;
             justify-content: center;
-            width: auto;
+            align-items: center;
+            width: 180px;
+            height: auto;
             flex-shrink: 0;
         }
 }
 
 
+                img {
+                    width: 100%;
+                    margin-top: 25px;
+                    margin-bottom: 25px;
+                }
 
         h3 {
             color: white;
