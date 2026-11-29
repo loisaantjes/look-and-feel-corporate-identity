@@ -275,23 +275,25 @@ Classes: .logo-balk*/
     width: 100%;
     gap: 0%;
 
-    .linkedin-big {
-        background-color: #fed200;
-        width: 100%;
-    }
+        a {
+        flex: 1;
+        height: 40px;
+        min-width: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
 
-    .whatsapp-big {
-        background-color: #ff5e31;
-        width: 100%;
-        height: auto;
-    }
+            &.linkedin-big {
+                background-color: #fed200;
+            }
 
-    .mail-big {
-        background-color: #32dcb4;
-        width: 100%;
-    }
-    }
-    
+            &.whatsapp-big {
+                background-color: #ff5e31;
+            }
+
+            &.mail-big {
+                background-color: #32dcb4;
+            }
 
 .logo-balk img {
     object-fit: contain;
