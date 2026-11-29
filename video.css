@@ -270,13 +270,10 @@ Classes: .logo-balk*/
     gap: 0;
 }
 
-.logo-balk a {
-    flex: 1;
-    min-width: 0;
-    height: 25px;
+.logo-balk { 
     display: flex;
-    justify-content: center;
-    align-items: center;
+    width: 100%;
+    gap: 0%;
 
     .linkedin-big {
         background-color: #fed200;
