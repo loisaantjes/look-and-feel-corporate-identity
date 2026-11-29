@@ -448,4 +448,8 @@ h4 a {
         width: 50px;
         height: 50px;
     }
+.info-onder {
+    display: flex;
+    flex-direction: column;
+    margin: 15px 20px;
 }
