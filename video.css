@@ -310,6 +310,11 @@ Classes: .logo-balk*/
         }
 }
 
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
 
 .aanmelden-nieuwsbrief {
     display: flex;
