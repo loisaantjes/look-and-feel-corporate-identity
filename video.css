@@ -295,9 +295,11 @@ Classes: .logo-balk*/
                 background-color: #32dcb4;
             }
 
-.logo-balk img {
-    object-fit: contain;
-    display: block;
+        img {
+            object-fit: contain;
+            display: block;
+            height: 20px;
+            width: auto;
 }
 
 .niks-missen {  
