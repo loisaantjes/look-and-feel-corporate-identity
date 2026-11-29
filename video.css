@@ -402,10 +402,10 @@ footer {
 
 
 
-.over-hvana ul a {
-    color: white;
-    text-decoration: none;
-    font-size: 18px;
+        h3 {
+            color: white;
+            text-align: center;
+        }
 }
 
 h4 a {
