@@ -14,8 +14,8 @@ Onder anderen: header, img, ul li a, h1.
 Classes: .header-top, .header-logo, .nav-menu, .pagina-titel*/
 header {
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
     position: sticky;
     background-color: rgba(0, 0, 0, 0.8);
     width: 100%;
@@ -31,13 +31,6 @@ header {
             margin-left: 15px;
             flex-shrink: 0;
         }
-}
-
-.header-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
 }
 
 .search {
@@ -164,7 +157,10 @@ Classes: .video-wrapper,  .video-grid, .video-item-link, .tumbnail-wrapper*/
 
 }
 
-.video-box {
+.uitgelichte-video {
+    line-height: 0;
+    border: 2px solid transparent; 
+    transition: border-color 0.2s ease;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -174,19 +170,14 @@ Classes: .video-wrapper,  .video-grid, .video-item-link, .tumbnail-wrapper*/
     max-width: 1080px;
     top: 0%;
 
-    @media (min-width: 648px) {
-         
-    }
-}
-
-.video-wrapper {
-    line-height: 0;
-    border: 2px solid transparent; 
-    transition: border-color 0.2s ease;
-
-    &:hover {
-        border-color: white;
-    }
+        
+        &:hover {
+            border-color: white;
+        }
+            
+            @media (min-width: 648px) {
+                    
+                }
 }
 
 .artikel-titel {
@@ -201,7 +192,7 @@ Classes: .video-wrapper,  .video-grid, .video-item-link, .tumbnail-wrapper*/
     }
 }
 
-p {
+.artikel-tekst {
     color: black;
 }
 
@@ -219,9 +210,14 @@ p {
 
 
 .multi-video-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    width: 100%;
     background-color: white;
+    box-sizing: border-box;
     padding-top: 10px;
-    padding-bottom: 0px;
+    padding-bottom: 0;
     padding-left: 5px;
     padding-right: 5px;
 
@@ -231,23 +227,21 @@ p {
         }
 }
 
-.thumbnail-wrapper {
+.kleine-video {
     display: inline-block;
     line-height: 0;
     border: 5px solid transparent; 
     transition: border-color 0.2s ease;
     margin-top: 0px;
+    box-sizing: border-box;
 
     &:hover {
         border-color: var(--primary-color);
     }
 }
 
-.video-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-}
+
+
 
 .video-caption {  
     margin-block-start: 5px;
@@ -402,14 +396,11 @@ footer {
             align-items: center;
             width: 180px;
             height: auto;
-            flex-shrink: 0;
-
-                img {
-                    width: 100%;
-                    margin-top: 25px;
-                    margin-bottom: 25px;
-                }
+            flex-shrink: 0; 
+            margin-top: 25px;
+            margin-bottom: 25px;
         }
+        
 
         h3 {
             color: white;
